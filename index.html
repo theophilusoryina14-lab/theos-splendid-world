@@ -2,84 +2,129 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>THEO'S SPLENDID WORLD</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #f4fff6;
-      color: #183b29;
-      text-align: center;
-    }
-    header {
-      background: #08783d;
-      color: white;
-      padding: 55px 15px;
-    }
-    header h1 { font-size: 32px; }
-    nav {
-      background: #064d2a;
-      padding: 15px;
-    }
-    nav a {
-      color: white;
-      margin: 10px;
-      text-decoration: none;
-    }
-    section { padding: 40px 20px; }
-    .welcome {
-      background: white;
-      margin: 25px auto;
-      padding: 25px;
-      max-width: 700px;
-      border-radius: 15px;
-    }
-    footer {
-      background: #064d2a;
-      color: white;
-      padding: 20px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THEO'S SPLENDID WORLD</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1fff5;
+  color: #183b29;
+  text-align: center;
+}
+header {
+  background: #08783d;
+  color: white;
+  padding: 55px 15px;
+}
+header h1 { font-size: 32px; }
+nav {
+  background: #064d2a;
+  padding: 18px 8px;
+}
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+section { padding: 35px 15px; }
+.card {
+  background: white;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #0001;
+}
+.flag {
+  width: 120px;
+  height: 75px;
+  margin: 20px auto;
+  display: flex;
+  border: 1px solid #ddd;
+}
+.green { background: #008751; flex: 1; }
+.white { background: white; flex: 1; }
+h2 { color: #08783d; }
+footer {
+  background: #064d2a;
+  color: white;
+  padding: 25px;
+}
+</style>
 </head>
 <body>
 
 <header>
-  <h1>THEO'S SPLENDID WORLD</h1>
-  <p>Welcome to my personal website!</p>
+<h1>THEO'S SPLENDID WORLD</h1>
+<p>Welcome to my personal website!</p>
+<p>Dream Big. Learn More. Shine Brighter.</p>
 </header>
 
 <nav>
-  <a href="#home">Home</a>
-  <a href="#about">About Me</a>
-  <a href="#contact">Contact</a>
+<a href="#home">Home</a>
+<a href="#about">About Me</a>
+<a href="#dreams">My Dreams</a>
+<a href="#interests">Interests</a>
+<a href="#contact">Contact</a>
 </nav>
 
 <section id="home">
-  <div class="welcome">
-    <h2>Welcome to My World!</h2>
-    <p>Hello everyone! My name is Theo.</p>
-    <p>I am proud to be Nigerian. This is my special
-    corner of the internet where I share my story,
-    interests and dreams.</p>
-  </div>
+<div class="card">
+<h2>Welcome to My World!</h2>
+<p>Hello everyone! My name is Theo.</p>
+<p>I am proud to be Nigerian. This is my special corner of the internet where I share my story, interests and dreams.</p>
+</div>
 </section>
 
 <section id="about">
-  <h2>About Me</h2>
-  <p>I believe in learning, creativity and making
-  the future brighter.</p>
-  <p>This is where my journey begins!</p>
+<div class="card">
+<h2>About Me</h2>
+<p>I believe in learning, creativity and making the future brighter.</p>
+<p>I enjoy discovering new ideas and developing myself.</p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>My Nigerian Pride 🇳🇬</h2>
+<div class="flag">
+<div class="green"></div>
+<div class="white"></div>
+<div class="green"></div>
+</div>
+<p>I am proud of my Nigerian roots and culture.</p>
+</div>
+</section>
+
+<section id="dreams">
+<div class="card">
+<h2>My Dreams and Ambitions</h2>
+<p>I dream of becoming successful, making a positive difference and building a bright future.</p>
+<p>Every day is an opportunity to learn and grow.</p>
+</div>
+</section>
+
+<section id="interests">
+<div class="card">
+<h2>My Interests</h2>
+<p>I enjoy learning, creativity, technology and discovering new things.</p>
+</div>
 </section>
 
 <section id="contact">
-  <h2>Contact</h2>
-  <p>Thank you for visiting my website.</p>
+<div class="card">
+<h2>Thank You for Visiting!</h2>
+<p>Welcome to Theo's world. I am glad you stopped by!</p>
+</div>
 </section>
 
 <footer>
-  <p>© 2026 THEO'S SPLENDID WORLD</p>
+<p>© 2026 THEO'S SPLENDID WORLD</p>
+<p>Created by Theo 🇳🇬</p>
 </footer>
 
 </body>
